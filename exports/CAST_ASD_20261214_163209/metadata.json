@@ -1,0 +1,266 @@
+{
+  "application": "CAST-ASD Live",
+  "model": "CAST-ASD MSDWild pretrained checkpoint",
+  "checkpoint": "C:\\CAST-ASD-Live\\models\\CAST-ASD\\weights\\msdwild_cast.ckpt",
+  "config": "C:\\CAST-ASD-Live\\models\\CAST-ASD\\configs\\msdwild\\cast.yaml",
+  "device": "cuda:0",
+  "gpu": "NVIDIA GeForce RTX 2050",
+  "sample_rate": 16000,
+  "camera_resolution": [
+    1280,
+    720
+  ],
+  "camera_fps_setting": 25,
+  "camera_reported_fps": 25.0,
+  "low_light_enhancement": true,
+  "session_duration_minutes": 1.0,
+  "speaking_threshold": 0.35,
+  "release_threshold": 0.25,
+  "confidence_alpha": 0.45,
+  "speaker_release_seconds": 1.5,
+  "events": [
+    {
+      "face_id": 1,
+      "start_seconds": 7.328,
+      "end_seconds": 8.328,
+      "raw_score": 0.58692,
+      "smoothed_score": 0.58692
+    },
+    {
+      "face_id": 1,
+      "start_seconds": 8.891,
+      "end_seconds": 9.891,
+      "raw_score": 0.08635,
+      "smoothed_score": 0.36166
+    },
+    {
+      "face_id": 1,
+      "start_seconds": 9.906,
+      "end_seconds": 10.906,
+      "raw_score": 0.55117,
+      "smoothed_score": 0.44694
+    },
+    {
+      "face_id": 1,
+      "start_seconds": 10.922,
+      "end_seconds": 11.922,
+      "raw_score": 0.97398,
+      "smoothed_score": 0.68411
+    },
+    {
+      "face_id": 1,
+      "start_seconds": 12.0,
+      "end_seconds": 13.0,
+      "raw_score": 0.98879,
+      "smoothed_score": 0.82122
+    },
+    {
+      "face_id": 1,
+      "start_seconds": 13.016,
+      "end_seconds": 14.016,
+      "raw_score": 0.95539,
+      "smoothed_score": 0.88159
+    },
+    {
+      "face_id": 1,
+      "start_seconds": 14.047,
+      "end_seconds": 15.047,
+      "raw_score": 0.64266,
+      "smoothed_score": 0.77407
+    },
+    {
+      "face_id": 1,
+      "start_seconds": 15.063,
+      "end_seconds": 16.063,
+      "raw_score": 0.9574,
+      "smoothed_score": 0.85657
+    },
+    {
+      "face_id": 1,
+      "start_seconds": 16.094,
+      "end_seconds": 17.094,
+      "raw_score": 0.8269,
+      "smoothed_score": 0.84322
+    },
+    {
+      "face_id": 1,
+      "start_seconds": 17.156,
+      "end_seconds": 18.156,
+      "raw_score": 0.83846,
+      "smoothed_score": 0.84108
+    },
+    {
+      "face_id": 1,
+      "start_seconds": 18.219,
+      "end_seconds": 19.219,
+      "raw_score": 0.68945,
+      "smoothed_score": 0.77285
+    },
+    {
+      "face_id": 1,
+      "start_seconds": 19.281,
+      "end_seconds": 20.281,
+      "raw_score": 0.60042,
+      "smoothed_score": 0.69525
+    },
+    {
+      "face_id": 1,
+      "start_seconds": 20.281,
+      "end_seconds": 21.281,
+      "raw_score": 0.3573,
+      "smoothed_score": 0.54317
+    },
+    {
+      "face_id": 1,
+      "start_seconds": 21.281,
+      "end_seconds": 22.281,
+      "raw_score": 0.04741,
+      "smoothed_score": 0.32008
+    },
+    {
+      "face_id": 1,
+      "start_seconds": 32.625,
+      "end_seconds": 33.625,
+      "raw_score": 0.47809,
+      "smoothed_score": 0.37718
+    },
+    {
+      "face_id": 1,
+      "start_seconds": 33.672,
+      "end_seconds": 34.672,
+      "raw_score": 0.26718,
+      "smoothed_score": 0.32768
+    },
+    {
+      "face_id": 1,
+      "start_seconds": 34.781,
+      "end_seconds": 35.781,
+      "raw_score": 0.84528,
+      "smoothed_score": 0.5606
+    },
+    {
+      "face_id": 1,
+      "start_seconds": 35.875,
+      "end_seconds": 36.875,
+      "raw_score": 0.77912,
+      "smoothed_score": 0.65894
+    },
+    {
+      "face_id": 1,
+      "start_seconds": 36.969,
+      "end_seconds": 37.969,
+      "raw_score": 0.39025,
+      "smoothed_score": 0.53803
+    },
+    {
+      "face_id": 1,
+      "start_seconds": 38.063,
+      "end_seconds": 39.063,
+      "raw_score": 0.58756,
+      "smoothed_score": 0.56032
+    },
+    {
+      "face_id": 1,
+      "start_seconds": 39.063,
+      "end_seconds": 40.063,
+      "raw_score": 0.52576,
+      "smoothed_score": 0.54477
+    },
+    {
+      "face_id": 1,
+      "start_seconds": 40.156,
+      "end_seconds": 41.156,
+      "raw_score": 0.57887,
+      "smoothed_score": 0.56011
+    },
+    {
+      "face_id": 1,
+      "start_seconds": 41.188,
+      "end_seconds": 42.188,
+      "raw_score": 0.43993,
+      "smoothed_score": 0.50603
+    },
+    {
+      "face_id": 1,
+      "start_seconds": 42.297,
+      "end_seconds": 43.297,
+      "raw_score": 0.72077,
+      "smoothed_score": 0.60266
+    },
+    {
+      "face_id": 1,
+      "start_seconds": 43.344,
+      "end_seconds": 44.344,
+      "raw_score": 0.42767,
+      "smoothed_score": 0.52392
+    },
+    {
+      "face_id": 1,
+      "start_seconds": 44.422,
+      "end_seconds": 45.422,
+      "raw_score": 0.48668,
+      "smoothed_score": 0.50716
+    },
+    {
+      "face_id": 1,
+      "start_seconds": 45.422,
+      "end_seconds": 46.422,
+      "raw_score": 0.08443,
+      "smoothed_score": 0.31693
+    },
+    {
+      "face_id": 1,
+      "start_seconds": 49.656,
+      "end_seconds": 50.656,
+      "raw_score": 0.79293,
+      "smoothed_score": 0.44155
+    },
+    {
+      "face_id": 1,
+      "start_seconds": 50.75,
+      "end_seconds": 51.75,
+      "raw_score": 0.53946,
+      "smoothed_score": 0.48561
+    },
+    {
+      "face_id": 1,
+      "start_seconds": 51.75,
+      "end_seconds": 52.75,
+      "raw_score": 0.3283,
+      "smoothed_score": 0.41482
+    },
+    {
+      "face_id": 1,
+      "start_seconds": 52.75,
+      "end_seconds": 53.75,
+      "raw_score": 0.30349,
+      "smoothed_score": 0.36472
+    },
+    {
+      "face_id": 1,
+      "start_seconds": 53.844,
+      "end_seconds": 54.844,
+      "raw_score": 0.38531,
+      "smoothed_score": 0.37399
+    },
+    {
+      "face_id": 1,
+      "start_seconds": 54.875,
+      "end_seconds": 55.875,
+      "raw_score": 0.17524,
+      "smoothed_score": 0.28455
+    }
+  ],
+  "face_ids_detected": [
+    1,
+    2,
+    3
+  ],
+  "face_ids_with_speaker_audio": [
+    1
+  ],
+  "speaker_audio_files": {
+    "1": "Speaker_1.wav"
+  },
+  "audio_note": "Speaker files contain time segments selected using CAST-ASD active-speaker predictions. They are portions of the original mixed microphone recording, not isolated voice tracks. Overlapping speakers and background sounds may remain in these files."
+}

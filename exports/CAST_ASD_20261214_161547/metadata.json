@@ -1,0 +1,32 @@
+{
+  "application": "CAST-ASD Live",
+  "model": "CAST-ASD MSDWild pretrained checkpoint",
+  "checkpoint": "C:\\CAST-ASD-Live\\models\\CAST-ASD\\weights\\msdwild_cast.ckpt",
+  "config": "C:\\CAST-ASD-Live\\models\\CAST-ASD\\configs\\msdwild\\cast.yaml",
+  "device": "cuda:0",
+  "sample_rate": 16000,
+  "camera_fps_setting": 25,
+  "session_duration_minutes": 1.0,
+  "speaking_threshold": 0.35,
+  "events": [
+    {
+      "face_id": 1,
+      "start_seconds": 10.157,
+      "end_seconds": 11.157,
+      "active_speaker_score": 0.45448
+    },
+    {
+      "face_id": 1,
+      "start_seconds": 17.219,
+      "end_seconds": 18.219,
+      "active_speaker_score": 0.42135
+    }
+  ],
+  "face_ids": [
+    1
+  ],
+  "speaker_audio_files": {
+    "1": "Speaker_1.wav"
+  },
+  "audio_note": "Speaker files contain time segments selected using CAST-ASD active-speaker predictions. They are portions of the original mixed microphone recording, not isolated voice tracks. Overlapping speakers and background sounds may remain in these files."
+}

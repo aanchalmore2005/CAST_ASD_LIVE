@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.py[cod]
+logs/*.log
+outputs/*
+!outputs/.gitkeep
+models/CAST-ASD/
+models/*.onnx
