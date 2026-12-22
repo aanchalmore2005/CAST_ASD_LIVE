@@ -135,3 +135,49 @@ WAVs are named `Speaker 1.wav`, `Speaker 2.wav`, and `Speaker 3.wav`. A speaker 
 ## Dependency compatibility note
 
 The notebook created a dedicated Python 3.11 environment in Kaggle. Python 3.12 and PyTorch 2.5.1+cu121 compatibility with every dependency in the original CAST-ASD repository was not demonstrated by the notebook. This package preserves your requested Python 3.12 target and existing torch installation, but the exact repository requirements may expose version conflicts. Do not force upgrades/downgrades blindly; use the worker log and repository dependency metadata to resolve any specific import error.
+
+
+
+CAST-ASD-Live + AV-MossFormer2 target-speaker extraction
+
+FILES
+- app.py: updated full application. Copy into the CAST-ASD-Live project root.
+- target_separator.py: AV-MossFormer2 backend. Keep beside app.py.
+- app_original.py: unchanged source backup used to prepare the update.
+
+INSTALL / RUN
+1. Back up your current project app.py.
+2. Copy the updated app.py and target_separator.py into:
+   C:\Hpy preojects\CAST-ASD-Live\
+   (same folder as the existing app.py; keep the literal folder spelling.)
+3. Keep the existing models folder and .venv unchanged.
+4. Run from the project folder using its existing environment:
+   python app.py
+5. Record a session, then press Q or wait for the duration to end.
+6. Post-session extraction runs. Exports are written under exports\CAST_ASD_<timestamp>\.
+
+REQUIREMENTS
+- Existing CAST-ASD, YuNet, microphone, and camera files must remain in their
+  current locations.
+- ClearVoice 0.1.2 and the AV_MossFormer2_TSE_16K pretrained checkpoint must
+  be available. If the checkpoint download previously timed out, model loading
+  may fail until the checkpoint is fully present.
+- No dependency reinstall is included or recommended.
+
+BEHAVIOUR
+- CAST-ASD live inference is kept in the capture loop.
+- AV-MossFormer2 runs after recording, once per tracked face, against the same
+  mixed microphone recording. This allows overlapping face targets to be
+  extracted independently and also processes sequential speech.
+- CAST-ASD activity events gate the 3-second extraction windows.
+- If extraction fails, the app still exports the previous CAST-ASD-selected
+  mixed snippets as a diagnostic fallback and marks them as NOT isolated in
+  metadata.json.
+
+IMPORTANT
+This is an integration candidate, not a claim of verified real-world source
+separation. Python syntax compilation was checked, but this environment cannot
+run the user's webcam, microphone, CUDA installation, or local ClearVoice
+checkpoint. Validate output quality with real recordings. The model may leave
+bleed-through, especially during overlapping speech; off-camera rejection is
+not guaranteed.
