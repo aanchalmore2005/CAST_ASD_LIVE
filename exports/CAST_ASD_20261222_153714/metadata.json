@@ -1,0 +1,73 @@
+{
+  "application": "CAST-ASD Live",
+  "model": "CAST-ASD MSDWild pretrained checkpoint",
+  "checkpoint": "C:\\Hpy preojects\\CAST-ASD-Live\\models\\CAST-ASD\\weights\\msdwild_cast.ckpt",
+  "config": "C:\\Hpy preojects\\CAST-ASD-Live\\models\\CAST-ASD\\configs\\msdwild\\cast.yaml",
+  "device": "cuda:0",
+  "gpu": "NVIDIA GeForce RTX 2050",
+  "sample_rate": 16000,
+  "camera_resolution": [
+    1280,
+    720
+  ],
+  "camera_fps_setting": 25,
+  "camera_reported_fps": 25.0,
+  "session_duration_minutes": 1.0,
+  "speaking_threshold": 0.25,
+  "release_threshold": 0.25,
+  "confidence_alpha": 0.45,
+  "speaker_release_seconds": 1.5,
+  "tracker_settings": {
+    "max_missing_seconds": 1.25,
+    "iou_threshold": 0.02,
+    "center_distance_gate": 0.65,
+    "max_size_ratio": 2.5,
+    "max_match_cost": 0.88
+  },
+  "face_ids_detected": [
+    1,
+    2,
+    3
+  ],
+  "voice_extraction_model": "AV_MossFormer2_TSE_16K",
+  "voice_extraction_device": null,
+  "voice_extraction_status": "skipped_no_speaker_events",
+  "speaker_files_are_isolated": false,
+  "audio_video_sync": "camera and CAST-ASD event timestamps are relative to the first captured microphone sample; each sliding audio window uses the audio callback end timestamp",
+  "audio_timeline_origin": "first microphone callback time minus first block duration",
+  "face_track_diagnostics": {
+    "1": {
+      "observed_frames": 36,
+      "first_seen_seconds": 0.064,
+      "last_seen_seconds": 3.189,
+      "max_observation_gap_seconds": 0.297
+    },
+    "2": {
+      "observed_frames": 583,
+      "first_seen_seconds": 4.736,
+      "last_seen_seconds": 59.846,
+      "max_observation_gap_seconds": 0.266
+    },
+    "3": {
+      "observed_frames": 1,
+      "first_seen_seconds": 16.814,
+      "last_seen_seconds": 16.814,
+      "max_observation_gap_seconds": 0.0
+    }
+  },
+  "unique_face_track_count": 3,
+  "visual_reference": "YuNet padded full-face crop converted to grayscale 224x224; separator applies its configured 112x112 center crop",
+  "limitations": [
+    "AV-MossFormer2 is a single-target extraction model. Each face is processed separately against the same microphone mixture.",
+    "Simultaneous speakers may have cross-talk; clean multi-speaker separation is not guaranteed.",
+    "CAST-ASD activity scores select candidate extraction windows; they do not prove that a voice was isolated.",
+    "A single microphone cannot physically reject off-camera voices. AV-TSE may suppress them only when the visual reference is clear.",
+    "The tracker is geometric; abrupt movement, occlusion, or detector failures can still split or swap identities.",
+    "Output signal checks are screening metrics, not proof of intelligibility or speaker purity."
+  ],
+  "voice_extraction_report": {},
+  "overlap_separation_diagnostics": [],
+  "fallback_note": "No extracted speaker waveform passed the signal screening checks. Only full_microphone.wav is exported; mixed microphone snippets are deliberately not labelled as isolated speaker files.",
+  "speaker_audio_files": {},
+  "events": []
+}
